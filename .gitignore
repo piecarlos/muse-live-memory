@@ -1,0 +1,7 @@
+__pycache__/
+*.db
+.venv-semantica/
+modelo-e5/
+MEMORY-index.md
+MEMORY-backup-*.md
+cabecalho.md
